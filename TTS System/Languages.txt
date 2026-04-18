@@ -1,0 +1,130 @@
+Hindi                           
+Gujarati                        
+Kannada                         
+Rajasthani
+Tamil
+Telugu
+Assamese
+Bengali
+Malayalam
+Marathi
+
+
+
+conda activate Hindi
+
+tts --text "हिंदी में अनुच्छेद (Paragraph) लेखन किसी एक विषय पर विचारों को संक्षिप्त, क्रमबद्ध और स्पष्ट रूप से 10-15 वाक्यों में प्रस्तुत करने की कला है। यह 4-6 पंक्तियों में मुख्य विचार को व्यक्त करता है, जिसमें सरल भाषा का उपयोग किया जाता है। एक अच्छा अनुच्छेद छोटे वाक्यों, बिना पुनरावृत्ति के, विषय का सटीक सार प्रदान करता है" `
+--model_path "models/v1/hi/fastpitch/best_model.pth" `
+--config_path "models/v1/hi/fastpitch/config.json" `
+--vocoder_path "models/v1/hi/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/hi/hifigan/config.json" `
+--speaker_idx female `
+--out_path "hindiih.wav"
+
+
+
+
+conda activate Gujarati
+
+
+tts --text "સોફ્ટવેર ટેકનોલોજી કાર્યક્ષમ કમ્પ્યુટિંગ, ઓટોમેશન અને કનેક્ટિવિટીને સક્ષમ કરીને આધુનિક નવીનતાને આગળ ધપાવે છે. તેમાં પ્રોગ્રામિંગ ભાષાઓ, ફ્રેમવર્ક, ઓપરેટિંગ સિસ્ટમ્સ, ડેટાબેઝ અને વાસ્તવિક દુનિયાની સમસ્યાઓનું નિરાકરણ લાવતા સાધનોનો સમાવેશ થાય છે. સતત ઉત્ક્રાંતિ સુરક્ષા, સ્કેલેબિલિટી અને પ્રદર્શનમાં સુધારો કરે છે, બુદ્ધિશાળી ડિઝાઇન અને વપરાશકર્તા-કેન્દ્રિત વિકાસ પ્રથાઓ દ્વારા વૈશ્વિક ડિજિટલ ઇકોસિસ્ટમમાં વ્યવસાયો, શિક્ષણ, આરોગ્યસંભાળ અને સંદેશાવ્યવહારને સશક્ત બનાવે છે." `
+--model_path "models/v1/gu/fastpitch/best_model.pth" `
+--config_path "models/v1/gu/fastpitch/config.json" `
+--vocoder_path "models/v1/gu/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/gu/hifigan/config.json" `
+--speaker_idx female `
+--out_path "gujratisound.wav"
+
+
+
+
+conda activate Kannada
+
+tts --text "ಸಾಫ್ಟ್‌ವೇರ್ ತಂತ್ರಜ್ಞಾನವು ಪರಿಣಾಮಕಾರಿ ಕಂಪ್ಯೂಟಿಂಗ್, ಯಾಂತ್ರೀಕೃತಗೊಂಡ ಮತ್ತು ಸಂಪರ್ಕವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಮೂಲಕ ಆಧುನಿಕ ನಾವೀನ್ಯತೆಯನ್ನು ಮುನ್ನಡೆಸುತ್ತದೆ. ಇದು ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳು, ಚೌಕಟ್ಟುಗಳು, ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್‌ಗಳು, ಡೇಟಾಬೇಸ್‌ಗಳು ಮತ್ತು ನೈಜ-ಪ್ರಪಂಚದ ಸಮಸ್ಯೆಗಳನ್ನು ಪರಿಹರಿಸುವ ಸಾಧನಗಳನ್ನು ಒಳಗೊಂಡಿದೆ. ನಿರಂತರ ವಿಕಸನವು ಭದ್ರತೆ, ಸ್ಕೇಲೆಬಿಲಿಟಿ ಮತ್ತು ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಸುಧಾರಿಸುತ್ತದೆ, ಬುದ್ಧಿವಂತ ವಿನ್ಯಾಸ ಮತ್ತು ಬಳಕೆದಾರ-ಕೇಂದ್ರಿತ ಅಭಿವೃದ್ಧಿ ಅಭ್ಯಾಸಗಳ ಮೂಲಕ ಜಾಗತಿಕ ಡಿಜಿಟಲ್ ಪರಿಸರ ವ್ಯವಸ್ಥೆಗಳಲ್ಲಿ ವ್ಯವಹಾರಗಳು, ಶಿಕ್ಷಣ, ಆರೋಗ್ಯ ರಕ್ಷಣೆ ಮತ್ತು ಸಂವಹನವನ್ನು ಸಬಲೀಕರಣಗೊಳಿಸುತ್ತದೆ." `
+--model_path "models/v1/kn/fastpitch/best_model.pth" `
+--config_path "models/v1/kn/fastpitch/config.json" `
+--vocoder_path "models/v1/kn/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/kn/hifigan/config.json" `
+--speaker_idx female `
+--out_path "kannadasound.wav"
+
+
+conda activate Rajasthani
+C:\Users\91840\Indic-TTS-master
+
+tts --text "सॉफ्टवेअर तकनीक मोडर्न इनोवेशन को धकेलती है जिसमें दक्ष संगणक, स्वचालना आणि प्रसारण योजना में मदद करती है। इसमें प्रोग्रामिंग भाषाएँ, अवलोकन, संचालन प्रणाली, डेटाबेस आणि उपकरण शामिल हैं जो वास्तविक दुनिया के समस्याओं को हल करते हैं। निरन्तर प्रगति सुरक्षा, पारदर्शिता आणि प्रदर्शन में सुधार करती है, जो व्यवसाय, शिक्षा, स्वास्थ्य और संचार को दुनिया ब्रह्मांड में डिजाइन आणि प्रयोक्ता-केन्द्रित विकास अभ्यासों के माध्यम से शक्तिशाली बनाती है।" `
+--model_path "models/v1/raj/fastpitch/best_model.pth" `
+--config_path "models/v1/raj/fastpitch/config.json" `
+--vocoder_path "models/v1/raj/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/raj/hifigan/config.json" `
+--speaker_idx female `
+--out_path "rajasthanii.wav"
+
+
+
+conda activate Tamil
+C:\Users\91840\Indic-TTS-master
+
+tts --text "மென்பொருள் தொழில்நுட்பம் திறமையான கணினிமயமாக்கல், ஆட்டோமேஷன் மற்றும் இணைப்பை செயல்படுத்துவதன் மூலம் நவீன கண்டுபிடிப்புகளை இயக்குகிறது. இதில் நிரலாக்க மொழிகள், கட்டமைப்புகள், இயக்க முறைமைகள், தரவுத்தளங்கள் மற்றும் நிஜ உலக சிக்கல்களைத் தீர்க்கும் கருவிகள் ஆகியவை அடங்கும். தொடர்ச்சியான பரிணாமம் பாதுகாப்பு, அளவிடுதல் மற்றும் செயல்திறனை மேம்படுத்துகிறது, அறிவார்ந்த வடிவமைப்பு மற்றும் பயனர் மையப்படுத்தப்பட்ட மேம்பாட்டு நடைமுறைகள் மூலம் உலகளாவிய டிஜிட்டல் சுற்றுச்சூழல் அமைப்புகள் முழுவதும் வணிகங்கள், கல்வி, சுகாதாரம் மற்றும் தகவல்தொடர்பு ஆகியவற்றை மேம்படுத்துகிறது." `
+--model_path "models/v1/ta/fastpitch/best_model.pth" `
+--config_path "models/v1/ta/fastpitch/config.json" `
+--vocoder_path "models/v1/ta/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/ta/hifigan/config.json" `
+--speaker_idx female `
+--out_path "tamilsound.wav"
+
+
+conda activate Telugu
+C:\Users\91840\Indic-TTS-master
+
+tts --text "సాఫ్ట్‌వేర్ టెక్నాలజీ సమర్థవంతమైన కంప్యూటింగ్, ఆటోమేషన్ మరియు కనెక్టివిటీని ప్రారంభించడం ద్వారా ఆధునిక ఆవిష్కరణలను నడిపిస్తుంది. ఇందులో ప్రోగ్రామింగ్ భాషలు, ఫ్రేమ్‌వర్క్‌లు, ఆపరేటింగ్ సిస్టమ్‌లు, డేటాబేస్‌లు మరియు వాస్తవ ప్రపంచ సమస్యలను పరిష్కరించే సాధనాలు ఉన్నాయి. నిరంతర పరిణామం భద్రత, స్కేలబిలిటీ మరియు పనితీరును మెరుగుపరుస్తుంది, తెలివైన డిజైన్ మరియు వినియోగదారు-కేంద్రీకృత అభివృద్ధి పద్ధతుల ద్వారా ప్రపంచ డిజిటల్ పర్యావరణ వ్యవస్థలలో వ్యాపారాలు, విద్య, ఆరోగ్య సంరక్షణ మరియు కమ్యూనికేషన్‌ను శక్తివంతం చేస్తుంది." `
+--model_path "models/v1/te/fastpitch/best_model.pth" `
+--config_path "models/v1/te/fastpitch/config.json" `
+--vocoder_path "models/v1/te/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/te/hifigan/config.json" `
+--speaker_idx female `
+--out_path "telugusound.wav"
+
+
+conda activate Assamese
+
+
+tts --text "মোৰ youtube চেনেলটো subscribe কৰি দিব" `
+--model_path "models/v1/as/fastpitch/best_model.pth" `
+--config_path "models/v1/as/fastpitch/config.json" `
+--vocoder_path "models/v1/as/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/as/hifigan/config.json" `
+--speaker_idx female `
+--out_path "assamese.wav"
+
+conda activate Bengali
+
+tts --text "আমার ইউটিউব চ্যানেলটি সাবস্ক্রাইব করুন।" `
+--model_path "models/v1/bn/fastpitch/best_model.pth" `
+--config_path "models/v1/bn/fastpitch/config.json" `
+--vocoder_path "models/v1/bn/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/bn/hifigan/config.json" `
+--speaker_idx female `
+--out_path "bengali.wav"
+
+
+conda activate Malayalam
+
+tts --text "എന്റെ യൂട്യൂബ് ചാനൽ സബ്സ്ക്രൈബ് ചെയ്യൂ." `
+--model_path "models/v1/ml/fastpitch/best_model.pth" `
+--config_path "models/v1/ml/fastpitch/config.json" `
+--vocoder_path "models/v1/ml/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/ml/hifigan/config.json" `
+--speaker_idx female `
+--out_path "malayalam.wav"
+
+
+conda activate Marathi
+
+tts --text "कृपया माझ्या युट्यूब चॅनेलला सबस्क्राईब करा." `
+--model_path "models/v1/mr/fastpitch/best_model.pth" `
+--config_path "models/v1/mr/fastpitch/config.json" `
+--vocoder_path "models/v1/mr/hifigan/best_model.pth" `
+--vocoder_config_path "models/v1/mr/hifigan/config.json" `
+--speaker_idx female `
+--out_path "marathi.wav"
